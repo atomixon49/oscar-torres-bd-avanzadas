@@ -1,0 +1,32 @@
+<Empleados>
+    <Empleado>
+        <ID>102</ID>
+        <Nombre>Alex</Nombre>
+        <Apellido>fernandez</Apellido>
+        <Salario>17000</Salario>
+        <Departamento>
+            <IDDepartamento>60</IDDepartamento>
+            <NombreDepartamento>IT</NombreDepartamento>
+        </Departamento>
+    </Empleado>
+    <Empleado>
+        <ID>100</ID>
+        <Nombre>Steven</Nombre>
+        <Apellido>King</Apellido>
+        <Salario>24000</Salario>
+        <Departamento>
+            <IDDepartamento>90</IDDepartamento>
+            <NombreDepartamento>Executive</NombreDepartamento>
+        </Departamento>
+    </Empleado>
+    <Empleado>
+        <ID>101</ID>
+        <Nombre>Camilo</Nombre>
+        <Apellido>Perez</Apellido>
+        <Salario>17000</Salario>
+        <Departamento>
+            <IDDepartamento>90</IDDepartamento>
+            <NombreDepartamento>Executive</NombreDepartamento>
+        </Departamento>
+    </Empleado>
+</Empleados>
